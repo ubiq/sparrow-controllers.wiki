@@ -18,7 +18,7 @@ Fix merge conflicts.
 At a minimum, run:
 ```
 nvm use
-yarn
+yarn setup
 yarn test
 yarn build
 ```
